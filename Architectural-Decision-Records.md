@@ -8,14 +8,14 @@ Want to understand why certain features are implemented the way they are in the 
 - [HTML](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/022621-HTML.md)
 
 #### Back-end
-- [Task List](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/020421-tasklist-class-backend.md)
-- [Timer](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/020421-timer-class-backend.md)
-- [Session Script](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/022321-session-script.md)
-- [Landing Page](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/030321-landing-page.md)
-- [Analytics Page](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/031321-analytics.md)
+- [Task List](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/020421-tasklist-class-backend.md)
+- [Timer](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/020421-timer-class-backend.md)
+- [Session Script](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/022321-session-script.md)
+- [Landing Page](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/030321-landing-page.md)
+- [Analytics Page](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/031321-analytics.md)
 
 #### Workflow
-- [Testing Framework](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/021421-jest-workflow.md)
-- [Style](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/021421-style-workflow.md)
-- [Deployment](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/022021-deployment-workflow.md)
-- [JSDocs](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/022021-jsdoc-workflow.md)
+- [Testing Framework](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/021421-jest-workflow.md)
+- [Style](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/021421-style-workflow.md)
+- [Deployment](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/022021-deployment-workflow.md)
+- [JSDocs](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/022021-jsdoc-workflow.md)
