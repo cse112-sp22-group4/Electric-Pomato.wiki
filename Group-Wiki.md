@@ -1,6 +1,7 @@
 # The TBDs! (Group 4)
 
 ## Table of Contents
+- [Home Page](https://github.com/cse112-sp22-group4/Electric-Pomato/wiki)
 - [Introduction](#introduction)
 - [Members](#members)
   - [Allen Zou](#allen-zou)
