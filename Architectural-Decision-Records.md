@@ -2,10 +2,10 @@
 Want to understand why certain features are implemented the way they are in the project? The Architectural Decision Records (ADRs) may answer your questions - elucidate the big decisions made in our team. Below is a list of links that will point you to specific ADRs in our repository.  
 
 #### Front-end
-- [High Fidelity Design](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/020121-high-fidelity-design-frontend.md)
-- [Image Assets](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/020321-image-assets-frontend.md)
-- [Cascading Style Sheets](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/022021-bootstrap-sass.md)
-- [HTML](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/022621-HTML.md)
+- [High Fidelity Design](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/020121-high-fidelity-design-frontend.md)
+- [Image Assets](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/020321-image-assets-frontend.md)
+- [Cascading Style Sheets](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/022021-bootstrap-sass.md)
+- [HTML](https://github.com/DonaldWolfson/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/022621-HTML.md)
 
 #### Back-end
 - [Task List](https://github.com/DonaldWolfson/cse110-w21-group29/blob/main/specs/adrs/020421-tasklist-class-backend.md)
