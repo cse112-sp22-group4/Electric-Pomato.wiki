@@ -1,4 +1,4 @@
-# Pomato! (Group 29)
+# The TBDs! (Group 4)
 
 ## Table of Contents
 - [Introduction](#introduction)
