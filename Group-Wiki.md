@@ -5,6 +5,8 @@
 - [Introduction](#introduction)
 - [Members](#members)
   - [Steven Harris](#steven-harris)
+  - [Liam Stone](#liam-stone)
+  - [Alan Wang](#alan-wang)
   - [Allen Zou](#allen-zou)
   - [Andy Young](#andy-young)
   - [Arman Mansourian](#arman-mansourian)
@@ -13,7 +15,7 @@
   - [Justin Lee](#justin-lee)
   - [Enrique Gan](#enrique-gan)
   - [Annika Hatcher](#annika-hatcher)
-  - [Liam Stone](#liam-stone)
+
 
 ## Introduction
 We are the TBDs! Our mission is to make the best Pomodoro Technique web application the world has ever seen! With our computer powers combined, we'll find and concoct the right ingredients to cook up a true **Dream Team**! We are excited to deliver this life changing application right to your favorite browser!
@@ -25,6 +27,9 @@ Hello, I'm Liam Stone! I am a 4th year Computer Engineering major still trying t
 
 ### [Steven Harris](https://github.com/HarrisSteven)
 Howdy! I'm Steven Harris, a 3rd year computer science major with interests in software engineering and computer vision research. I have some experience with mobile development, cloud computing, and hardware security research. When I'm not working, I enjoy playing sports like basketball and soccer, playing the guitar, and working out.
+
+### [Alan Wang](https://github.com/alanlwang1)
+Hello, I'm Alan Wang, a 3rd year Computer Science major with 3 years of technical internship experience. In my spare time, I enjoy cooking, working out, playing video games (mostly League of Legends), and watching anime. I'm excited to work with this group as we improve the Pomodoro Timer application. 
 
 ### [Allen Zou](https://allenzou123.github.io/)
 Hi! My name is Allen Zou. I'm a 4th year student who majors in Computer Science. I have more than 6 years of experience in Java, about 2 years of experience in C/C++, and a few months of experience in Python, although I currently have no internship or work experience; however, I do have some research experience, specifically in Bayesian Optimization. My main hobby is playing Technical Vanilla SMP Minecraft, and I have an interest in machine learning. I'm looking forward to working with this group as we develop the Pomodoro Timer application!
