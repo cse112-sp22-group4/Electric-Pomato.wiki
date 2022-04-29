@@ -4,6 +4,7 @@
 - [Home Page](https://github.com/cse112-sp22-group4/Electric-Pomato/wiki)
 - [Introduction](#introduction)
 - [Members](#members)
+  - [Steven Harris](#steven-harris)
   - [Allen Zou](#allen-zou)
   - [Andy Young](#andy-young)
   - [Arman Mansourian](#arman-mansourian)
