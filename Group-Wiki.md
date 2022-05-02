@@ -10,7 +10,7 @@
   - [Alan Wang](#alan-wang)
   - [Christopher Yoon](#christopher-yoon)
   - [Luke Menezes](#luke-menezes)
-  - [Xingyu Zhu](#zingyu-zhu)
+  - [Xingyu Zhu](#xingyu-zhu)
   - [Meshach Adoe](#meshach-adoe)
   - [Allen Zou](#allen-zou)
   - [Andy Young](#andy-young)
