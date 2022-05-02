@@ -5,6 +5,7 @@
 - [Introduction](#introduction)
 - [Members](#members)
   - [Steven Harris](#steven-harris)
+  - [Mark Bussard](#mark-bussard)
   - [Liam Stone](#liam-stone)
   - [Alan Wang](#alan-wang)
   - [Allen Zou](#allen-zou)
@@ -21,6 +22,9 @@
 We are the TBDs! Our mission is to make the best Pomodoro Technique web application the world has ever seen! With our computer powers combined, we'll find and concoct the right ingredients to cook up a true **Dream Team**! We are excited to deliver this life changing application right to your favorite browser!
 
 ## Members
+
+### [Mark Bussard](https://github.com/markbussard)
+Hello, I'm Mark Bussard, a 4th year Computer Science major with a heavy interest in web development. I have 2 years of experience working as a full stack web developer. In my spare time I enjoy working out, watching sports (mainly Basketball and some Football), and exploratory programming. 
 
 ### [Liam Stone](https://liamstone1814.github.io/cse110lab2/)
 Hello, I'm Liam Stone! I am a 4th year Computer Engineering major still trying to find my biggest passion within the field. So far I have found my favorite things to be when I'm working on any project trying to debug something. I know professor said that we are going from puzzles to projects, but the puzzles have always been the most interesting for me (in any part of coding). I'm excited to learn more about software engineering as I think this is the most realistic field that I will find myself in, in the future.
