@@ -8,6 +8,9 @@
   - [Mark Bussard](#mark-bussard)
   - [Liam Stone](#liam-stone)
   - [Alan Wang](#alan-wang)
+  - [Christopher Yoon](#christopher-yoon)
+  - [Luke Menezes](#luke-menezes)
+  - [Meshach Adoe](#meshach-adoe)
   - [Allen Zou](#allen-zou)
   - [Andy Young](#andy-young)
   - [Arman Mansourian](#arman-mansourian)
@@ -40,6 +43,9 @@ Hey, I'm Christopher Yoon. I'm a 3rd year Cognitive Science (Spec. Design & Inte
 
 ### [Luke Menezes](https://github.com/LJMNZS) 
 Hi, I'm Luke Menezes, a 4th year Computer Engineering major interested in back-end web development and machine learning. Outside of programming, I'm also interested in playing video games and following and playing football (soccer). I'm looking forward to improving this Pomodoro Timer and I hope we can see a fully developed beta website by the end of this quarter.
+
+### [Meshach Adoe](https://github.com/meshachadoe)
+Hey, I'm Meshach Adoe, a 3rd year Computer Science major with a minor in Design. I have had extensive experience in front-end web development and user interface design. In my spare time, I enjoy watching sitcoms and trying out new food spots in San Diego. I'm looking forward to continuing the development of this Pomodoro timer and building out features that would help it reach its full potential.
 
 ### [Allen Zou](https://allenzou123.github.io/)
 Hi! My name is Allen Zou. I'm a 4th year student who majors in Computer Science. I have more than 6 years of experience in Java, about 2 years of experience in C/C++, and a few months of experience in Python, although I currently have no internship or work experience; however, I do have some research experience, specifically in Bayesian Optimization. My main hobby is playing Technical Vanilla SMP Minecraft, and I have an interest in machine learning. I'm looking forward to working with this group as we develop the Pomodoro Timer application!
