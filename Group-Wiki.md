@@ -34,6 +34,9 @@ Hello, I'm Alan Wang, a 3rd year Computer Science major with 3 years of technica
 ### [Christopher Yoon](https://github.com/46chris) 
 Hey, I'm Christopher Yoon. I'm a 3rd year Cognitive Science (Spec. Design & Interaction) major with interests in full stack web development. Whenever I have some spare time, I like to play video games, workout, or go on hikes. I'm excited to work on this Pomodoro Timer this quarter and hope we can have a successful 1.0 by the end of it! 
 
+### [Luke Menezes](https://github.com/LJMNZS) 
+Hi, I'm Luke Menezes, a 4th year Computer Engineering major interested in back-end web development and machine learning. Outside of programming, I'm also interested in playing video games and following and playing football (soccer). I'm looking forward to improving this Pomodoro Timer and I hope we can see a fully developed beta website by the end of this quarter.
+
 ### [Allen Zou](https://allenzou123.github.io/)
 Hi! My name is Allen Zou. I'm a 4th year student who majors in Computer Science. I have more than 6 years of experience in Java, about 2 years of experience in C/C++, and a few months of experience in Python, although I currently have no internship or work experience; however, I do have some research experience, specifically in Bayesian Optimization. My main hobby is playing Technical Vanilla SMP Minecraft, and I have an interest in machine learning. I'm looking forward to working with this group as we develop the Pomodoro Timer application!
 
