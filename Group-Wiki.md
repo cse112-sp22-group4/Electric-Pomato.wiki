@@ -33,7 +33,7 @@ Hello, I'm Mark Bussard, a 4th year Computer Science major with a heavy interest
 ### [Liam Stone](https://liamstone1814.github.io/cse110lab2/)
 Hello, I'm Liam Stone! I am a 4th year Computer Engineering major still trying to find my biggest passion within the field. So far I have found my favorite things to be when I'm working on any project trying to debug something. I know professor said that we are going from puzzles to projects, but the puzzles have always been the most interesting for me (in any part of coding). I'm excited to learn more about software engineering as I think this is the most realistic field that I will find myself in, in the future.
 
-### [Xingyu Zhu]
+### [Xingyu Zhu](https:github.com)
 TODO
 
 ### [Steven Harris](https://github.com/HarrisSteven)
