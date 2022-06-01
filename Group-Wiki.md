@@ -3,7 +3,7 @@
 ## Table of Contents
 - [Home Page](https://github.com/cse112-sp22-group4/Electric-Pomato/wiki)
 - [Introduction](#introduction)
-- [Members](#members)
+- [New Members](#members)
   - [Mark Bussard](#mark-bussard)
   - [Liam Stone](#liam-stone)
   - [Steven Harris](#steven-harris)
@@ -12,6 +12,7 @@
   - [Luke Menezes](#luke-menezes)
   - [Xingyu Zhu](#xingyu-zhu)
   - [Meshach Adoe](#meshach-adoe)
+- [Old Members](#members)
   - [Allen Zou](#allen-zou)
   - [Andy Young](#andy-young)
   - [Arman Mansourian](#arman-mansourian)
