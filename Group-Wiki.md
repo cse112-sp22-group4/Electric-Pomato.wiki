@@ -12,7 +12,7 @@
   - [Luke Menezes](#luke-menezes)
   - [Xingyu Zhu](#xingyu-zhu)
   - [Meshach Adoe](#meshach-adoe)
-- [Old Members](#allen-zou)
+- [Previous Members](#allen-zou)
   - [Allen Zou](#allen-zou)
   - [Andy Young](#andy-young)
   - [Arman Mansourian](#arman-mansourian)
