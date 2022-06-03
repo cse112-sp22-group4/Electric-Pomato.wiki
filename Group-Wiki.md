@@ -52,7 +52,7 @@ Hi, I'm Luke Menezes, a 4th year Computer Engineering major interested in back-e
 ### [Meshach Adoe](https://github.com/meshachadoe)
 Hey, I'm Meshach Adoe, a 3rd year Computer Science major with a minor in Design. I have had extensive experience in front-end web development and user interface design. In my spare time, I enjoy watching sitcoms and trying out new food spots in San Diego. I'm looking forward to continuing the development of this Pomodoro timer and building out features that would help it reach its full potential.
 
-### Previous Members
+## Previous Members
 
 
 ### [Allen Zou](https://allenzou123.github.io/)
