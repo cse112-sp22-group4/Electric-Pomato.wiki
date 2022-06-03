@@ -3,7 +3,7 @@
 ## Table of Contents
 - [Home Page](https://github.com/cse112-sp22-group4/Electric-Pomato/wiki)
 - [Introduction](#introduction)
-- [New Members](#members)
+- [New Members](#current-members)
   - [Mark Bussard](#mark-bussard)
   - [Liam Stone](#liam-stone)
   - [Steven Harris](#steven-harris)
@@ -12,7 +12,7 @@
   - [Luke Menezes](#luke-menezes)
   - [Xingyu Zhu](#xingyu-zhu)
   - [Meshach Adoe](#meshach-adoe)
-- [Previous Members](#allen-zou)
+- [Previous Members](#previous-members)
   - [Allen Zou](#allen-zou)
   - [Andy Young](#andy-young)
   - [Arman Mansourian](#arman-mansourian)
@@ -26,7 +26,7 @@
 ## Introduction
 We are the TBDs! Our mission is to make the best Pomodoro Technique web application the world has ever seen! With our computer powers combined, we'll find and concoct the right ingredients to cook up a true **Dream Team**! We are excited to deliver this life changing application right to your favorite browser!
 
-## Members
+## Current Members
 
 ### [Mark Bussard](https://github.com/markbussard)
 Hello, I'm Mark Bussard, a 4th year Computer Science major with a heavy interest in web development. I have 2 years of experience working as a full stack web developer. In my spare time I enjoy working out, watching sports (mainly Basketball and some Football), and exploratory programming. 
@@ -51,6 +51,9 @@ Hi, I'm Luke Menezes, a 4th year Computer Engineering major interested in back-e
 
 ### [Meshach Adoe](https://github.com/meshachadoe)
 Hey, I'm Meshach Adoe, a 3rd year Computer Science major with a minor in Design. I have had extensive experience in front-end web development and user interface design. In my spare time, I enjoy watching sitcoms and trying out new food spots in San Diego. I'm looking forward to continuing the development of this Pomodoro timer and building out features that would help it reach its full potential.
+
+### Previous Members
+
 
 ### [Allen Zou](https://allenzou123.github.io/)
 Hi! My name is Allen Zou. I'm a 4th year student who majors in Computer Science. I have more than 6 years of experience in Java, about 2 years of experience in C/C++, and a few months of experience in Python, although I currently have no internship or work experience; however, I do have some research experience, specifically in Bayesian Optimization. My main hobby is playing Technical Vanilla SMP Minecraft, and I have an interest in machine learning. I'm looking forward to working with this group as we develop the Pomodoro Timer application!
