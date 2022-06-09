@@ -1,0 +1,4 @@
+- [Intro Video](https://www.youtube.com/watch?v=jpUF9s3kOvs)
+- [Status Update Video](https://youtu.be/ZjGIHSCg_2c)
+- [Final Public Video](https://youtu.be/S8_4U5j35cs)
+- [Final Private Video](https://youtu.be/6IFvMrvgtxw)
