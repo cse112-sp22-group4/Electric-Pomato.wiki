@@ -3,3 +3,4 @@
 - [Status Update Video](https://youtu.be/ZjGIHSCg_2c)
 - [Final Public Video](https://youtu.be/S8_4U5j35cs)
 - [Final Private Video](https://youtu.be/6IFvMrvgtxw)
+- [Pipeline Demo Video](https://youtu.be/7XHOY6MUNAA)
