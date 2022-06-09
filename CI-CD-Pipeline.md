@@ -1,5 +1,6 @@
 All resources on the CI/CD pipeline can be found in the `cse112-sp22-group4/Electric-Pomato/admin/ci_cd/` directory.  
-We have made new changes to the pipeline which can be viewed [here](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/admin/ci_cd/TBDs/phase1.md)
+We have made new changes to the pipeline which can be viewed [here](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/admin/ci_cd/phase1.md)  
+
 Changes to pipeline:
  - Added step for running minification on the source code before deployment
  - Added step for deploying a staging version of the website when a pull request is opened
