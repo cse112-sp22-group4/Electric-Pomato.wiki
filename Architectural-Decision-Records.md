@@ -3,9 +3,9 @@ Want to understand why certain features are implemented the way they are in the 
 ### Current Team ADRs 
 #### App
 - [New Frontend Design](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/051022-frontend-decisions.md)
-- [Sprint 2 ADR](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/sprint2-ADR.md)
+- [Sprint 2 ADR](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/052022-sprint2-ADR.md)
 - [Changing to Chart.js](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/052522-charting-library.md)
-- [Sprint 3 ADR](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/sprint3-adr.md)
+- [Sprint 3 ADR](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/052822-sprint3-adr.md)
 
 #### CI/CD Pipeline 
 - [Parcel Bundler](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/specs/adrs/043022-parcel-bundler.md)
