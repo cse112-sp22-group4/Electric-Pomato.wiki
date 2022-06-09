@@ -6,8 +6,8 @@
 4. Add a `Title` for the issue:
    - The title should be concise, but explain the general feature/issue.
    - Include the type of issue in brackets with the title, e.g. '[Enhancement] <title>'
-   - Eg: `Issue with break timer not resetting`
-   - Eg: `Add End of Day graphs of Expected Vs. Actual Pomodoros`
+   - Eg: `[Bug] Issue with break timer not resetting`
+   - Eg: `[Enhancement] Add End of Day graphs of Expected Vs. Actual Pomodoros`
 5. Make sure to `Leave a Comment` describing the issue or feature.
    - Should have a couple sentences describing the feature or issue.
      - If design was very specified, leave little to interpret.
