@@ -22,5 +22,5 @@ This won't be very strict, just general steps to follow.
 6. Once the feature is done, leave a comment on the issue saying so, don't close it yet.
 7. Make a pull request.
 8. Reviewer then goes through the code and checks off that it works.
-    - This may involve, unit testing, debugging, and reviewing documentation.
+    - This may involve, unit testing, debugging, end-to-end testing, manual testing, and reviewing documentation.
     - The reviewer may need to ping the original assignee for to go back and fix something, add clarity (code comments), etc.
