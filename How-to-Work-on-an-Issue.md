@@ -8,9 +8,9 @@ This won't be very strict, just general steps to follow.
     - Look for any possible links given or descriptions about the issue/feature.
 3. Do any extra research.
     - The more you understand the issue/feature before coding, the less fixing you'll have to do.
-4. For features, create a new branch named after the issue.
-    - Eg: `git checkout -b issue_with_break_timer_not_resetting` creates a local branch.
-       - `git push origin issue_with_break_timer_not_resetting` pushes the branch to github.
+4. For features, create a new branch named after the issue following the formatting scheme described in [README](https://github.com/cse112-sp22-group4/Electric-Pomato#branches).
+    - Eg: `git checkout -b bug/issue-with-break-timer-not-resetting` creates a local branch.
+       - `git push origin bug/issue-with-break-timer-not-resetting` pushes the branch to github.
        - More info can be found [here](https://stackoverflow.com/questions/1519006/how-do-you-create-a-remote-git-branch).
     - Features should have their own branch to keep the `main` branch clean and bug free (hopefully).
     - This can help the debugger, reviewer, or unit tester, have a unified place of work.
