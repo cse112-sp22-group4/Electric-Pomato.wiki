@@ -7,4 +7,4 @@ Changes to pipeline:
  - Added step for Cypress end-to-end testing after deployment to staging
  - Changed workflows to only run when specific files/folders are changed
 
-The previous status document can be found [here](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/admin/ci_cd/cse_110/old/Team%2029%20-%20CI_CD%20Pipeline.pdf).
+The previous status document can be found [here](https://github.com/cse112-sp22-group4/Electric-Pomato/blob/main/admin/ci_cd/cse_110/Team%2029%20-%20CI_CD%20Pipeline%20Phase%202.pdf).
